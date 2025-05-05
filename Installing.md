@@ -9,7 +9,7 @@ https://www.tech-recipes.com/internet/android/android-allow-installation-of-non-
 After you have enabled non-market app installation fire up your phone / tablet browser and head to the releases page.  
 https://github.com/jakebullet70/HomeCentral/releases (Download the latest version)  
 Or directly  
-http://sadlogic.com/HomeCentral/HomeCentral.apk (This will always be the latest version - link is case sensitive - use this on older Android devices that can no longer browse GitHub)  
+http://sadlogic.com/homecentral/HomeCentral.apk (This will always be the latest version - link is case sensitive - use this on older Android devices that can no longer browse GitHub)  
 
 -- Or in the F-Droid repository in the izzysoft repo    TODO
 -- https://android.izzysoft.de/repo/info                TODO
