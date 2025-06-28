@@ -3,7 +3,7 @@ Photo Album Page
 ![photo-album-page](https://github.com/user-attachments/assets/b46ff133-f4f1-4fef-859b-e6181b284621)
 
 To add your own pictures to the photo album you need to add a folder called 'hc_pics' (no quotes) to your device.  
-On first run  the app will scan and search for it.  
+On first run the app will scan and search for it. If you ever change your existing photos you need to rescan. There is an option on the Hambuger menu to do that.   
 
 Valid paths are:  
  1. SD card root: /hc_pics 
