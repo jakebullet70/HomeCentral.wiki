@@ -12,7 +12,7 @@ Valid paths are:
  4. Internal /Android/data/sadLogic.HomeCentral/files/shared/hc_pics 
  5. Removable/MicroSD/hc_pics
 
-If no pictures are found the App will show what paths it searched. The reason it was done this way is because of the way Android - Google allows pernissions. It has changed mutible times what folders can be read from. What folder is OK in Android 5 will not work in Android 9.  
+If no pictures are found the App will show what paths it searched. The reason it was done this way is because of the way Android - Google allows pernissions. It has changed mutiple times what folders can be read from. What folder is OK in Android 5 will not work in Android 9.  
 
 
 
