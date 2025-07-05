@@ -11,8 +11,8 @@ https://github.com/jakebullet70/HomeCentral/releases (Download the latest versio
 Or directly  
 http://sadlogic.com/homecentral/HomeCentral.apk (This will always be the latest version - link is case sensitive - use this on older Android devices that can no longer browse GitHub)  
 
--- Or in the F-Droid repository in the izzysoft repo    TODO
--- https://android.izzysoft.de/repo/info                TODO
+-- Or in the F-Droid repository in the izzysoft repo  
+-- https://apt.izzysoft.de/fdroid/index/apk/sadLogic.HomeCentral  
 Install it.
 
 Note: There are so many variations of Android the above steps might not work for you. In that case it is better to head over to a generic Android support forum and ask questions there on your specific Android version and how to install non-market apps.  
